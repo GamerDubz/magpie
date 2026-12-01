@@ -282,6 +282,17 @@ magpie plugin options model-map '{"mapping": {"fast": "deepseek/deepseek-chat"}}
 - **WSL**：在 Windows 上，WSL 发行版里的 Agent 一样能配置，会话也一样统计。
 - **保持唤醒**、浅色和深色，在 [Omarchy](https://omarchy.org) 上跟随你的主题。
 
+## Agent skills
+
+本仓库带有 agent skills 市场，方便编程 Agent 安装驱动 magpie CLI（provider、Agent、路由组、配额）的指引。先添加市场，再安装 `magpie` 插件：
+
+```sh
+claude plugin marketplace add yetone/magpie && claude plugin install magpie@magpie
+codex plugin marketplace add yetone/magpie && codex plugin install magpie@magpie
+```
+
+通用入口是 [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json)，skills 在 [`.agents/plugins/magpie/skills/`](.agents/plugins/magpie/skills/)。
+
 ## 文档
 
 | | |

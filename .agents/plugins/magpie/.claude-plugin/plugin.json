@@ -1,0 +1,19 @@
+{
+  "name": "magpie",
+  "version": "0.1.0",
+  "description": "Teach coding agents how to install magpie, add providers, wire agents to models, build routing groups, and check quotas.",
+  "author": {
+    "name": "yetone",
+    "url": "https://github.com/yetone"
+  },
+  "homepage": "https://usemagpie.ai",
+  "repository": "https://github.com/yetone/magpie",
+  "license": "MIT",
+  "keywords": [
+    "magpie",
+    "ai-gateway",
+    "routing",
+    "subscriptions",
+    "agent-skills"
+  ]
+}

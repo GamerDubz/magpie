@@ -1,0 +1,20 @@
+{
+  "name": "magpie",
+  "interface": {
+    "displayName": "magpie"
+  },
+  "plugins": [
+    {
+      "name": "magpie",
+      "source": {
+        "source": "local",
+        "path": "./.agents/plugins/magpie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "magpie",
+  "version": "0.1.0",
+  "description": "Teach coding agents how to install magpie, add providers, wire agents to models, build routing groups, and check quotas.",
+  "author": {
+    "name": "yetone",
+    "url": "https://github.com/yetone"
+  },
+  "homepage": "https://usemagpie.ai",
+  "repository": "https://github.com/yetone/magpie",
+  "license": "MIT",
+  "keywords": [
+    "magpie",
+    "ai-gateway",
+    "routing",
+    "failover",
+    "subscriptions",
+    "claude-code",
+    "codex",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "magpie",
+    "shortDescription": "Pool paid AI plans for any coding agent",
+    "longDescription": "magpie pools every AI plan you pay for behind one local gateway so any coding agent can use any of them. These skills cover installing magpie, adding providers and subscription accounts, wiring agents to models, building routing groups that fail over when a quota runs out, and checking what is left with magpie quota. Prefer the magpie CLI and docs at usemagpie.ai over guessing config formats.",
+    "developerName": "yetone",
+    "category": "Developer Tools",
+    "capabilities": ["Read"],
+    "websiteURL": "https://usemagpie.ai",
+    "supportURL": "https://discord.gg/vGSnD3ZKQF",
+    "privacyPolicyURL": "https://usemagpie.ai/docs/privacy",
+    "brandColor": "#111112",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Install magpie and put Claude Code on DeepSeek V4 Pro.",
+      "Make a routing group that fails over between Claude Max and Copilot Opus.",
+      "Show what is left on every plan with magpie quota."
+    ]
+  }
+}

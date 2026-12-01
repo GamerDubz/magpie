@@ -1,0 +1,26 @@
+{
+  "name": "magpie",
+  "description": "Agent skills for magpie: pool paid AI plans and drive any coding agent through one local gateway",
+  "owner": {
+    "name": "yetone",
+    "url": "https://github.com/yetone"
+  },
+  "plugins": [
+    {
+      "name": "magpie",
+      "displayName": "magpie",
+      "source": "./.agents/plugins/magpie",
+      "description": "Teach coding agents how to install magpie, add providers, wire agents to models, build routing groups, and check quotas.",
+      "category": "development",
+      "keywords": [
+        "magpie",
+        "ai-gateway",
+        "routing",
+        "claude-code",
+        "codex",
+        "subscriptions",
+        "agent-skills"
+      ]
+    }
+  ]
+}

@@ -282,6 +282,17 @@ Find them under Plugins › Discover › Gateway middleware. See [Gateway middle
 - **WSL**: on Windows, agents inside WSL distros are wired too, and their sessions counted.
 - **Keep awake**, light and dark, and your theme's look on [Omarchy](https://omarchy.org).
 
+## Agent skills
+
+This repository ships an agent-skills marketplace so coding agents can install guidance for driving magpie's CLI (providers, agents, routing groups, quotas). Add the marketplace, then install the `magpie` plugin:
+
+```sh
+claude plugin marketplace add yetone/magpie && claude plugin install magpie@magpie
+codex plugin marketplace add yetone/magpie && codex plugin install magpie@magpie
+```
+
+The generic entry point is [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json). Skills live under [`.agents/plugins/magpie/skills/`](.agents/plugins/magpie/skills/).
+
 ## Documentation
 
 | | |
